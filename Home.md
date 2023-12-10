@@ -6,4 +6,4 @@ Luego los tipos de jugadores
 ![image](https://github.com/marzo245/ProyectoPOOB/assets/58009401/dd26370d-b833-4872-a150-a132a0deed81)
 Si juegas contra maquina elijes el tipo de maquina
 ![image](https://github.com/marzo245/ProyectoPOOB/assets/58009401/83af19c1-447c-4fe3-9c5d-adb55890f96c)
-Así seria el plano general del juego
+Así seria el plano general del juego, las fichas azules son teleports y las rojas son minas
